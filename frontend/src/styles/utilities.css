@@ -1,0 +1,75 @@
+.site-container {
+  width: min(100% - 48px, var(--container-width));
+  margin: 0 auto;
+}
+
+.eyebrow {
+  margin: 0 0 16px;
+  font-size: 12px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.section-heading {
+  max-width: 760px;
+  margin-bottom: 48px;
+}
+
+.section-title {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 56px);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+}
+
+.section-description {
+  margin: 20px 0 0;
+  font-size: 19px;
+  line-height: 1.75;
+  color: var(--color-text-soft);
+}
+
+.ui-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 0 28px;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.2s ease;
+  box-shadow: var(--shadow-soft);
+}
+
+.ui-button--primary {
+  background: linear-gradient(180deg, var(--color-accent) 0%, var(--color-accent-dark) 100%);
+  color: #ffffff;
+}
+
+.ui-button--primary:hover {
+  transform: translateY(-1px);
+}
+
+.ui-button--secondary {
+  border: 1px solid rgba(21, 52, 95, 0.14);
+  background: rgba(255, 255, 255, 0.82);
+  color: var(--color-text);
+}
+
+.ui-button--secondary:hover {
+  background: #ffffff;
+}
+
+.page-stub {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 24px;
+  color: var(--color-text-soft);
+}

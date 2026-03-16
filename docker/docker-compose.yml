@@ -1,0 +1,47 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: comtel-postgres
+    restart: always
+    environment:
+      POSTGRES_DB: comtel
+      POSTGRES_USER: comtel
+      POSTGRES_PASSWORD: comtelpass
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - comtel-network
+
+  backend:
+    image: node:20-alpine
+    container_name: comtel-backend
+    working_dir: /app
+    volumes:
+      - /opt/comtel-web/backend:/app
+    command: sh -lc "apk add --no-cache libc6-compat python3 make g++ && npm install && npm run build && npm run start"
+    ports:
+      - "1337:1337"
+    depends_on:
+      - postgres
+    networks:
+      - comtel-network
+
+  frontend:
+    image: node:20-alpine
+    container_name: comtel-frontend
+    working_dir: /app
+    volumes:
+      - /opt/comtel-web/frontend:/app
+    command: sh -lc "npm install && rm -rf .next && npm run build && npm run start -- --hostname 0.0.0.0 --port 3000"
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    networks:
+      - comtel-network
+
+volumes:
+  postgres_data:
+
+networks:
+  comtel-network:

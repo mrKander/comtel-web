@@ -1,0 +1,119 @@
+.home-contact-cta {
+  padding: 64px 0 84px;
+}
+
+.home-contact-cta__box {
+  padding: 36px;
+  border: 1px solid rgba(20, 58, 102, 0.08);
+  border-radius: 24px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(238, 244, 251, 0.94));
+  box-shadow: 0 14px 32px rgba(24, 59, 104, 0.08);
+}
+
+.home-contact-cta__intro {
+  max-width: 760px;
+  margin-bottom: 28px;
+}
+
+.home-contact-cta__text {
+  margin: 14px 0 0;
+  max-width: 720px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-text-soft);
+}
+
+.home-contact-cta__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.home-contact-cta__item {
+  padding: 20px 20px 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(20, 58, 102, 0.08);
+}
+
+.home-contact-cta__item--wide {
+  grid-column: 1 / -1;
+}
+
+.home-contact-cta__label {
+  margin: 0 0 10px;
+  font-size: 11px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.home-contact-cta__value {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--color-text);
+  word-break: break-word;
+}
+
+.home-contact-cta__value--link {
+  display: inline-block;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.home-contact-cta__value--link:hover,
+.home-contact-cta__value--link:focus-visible {
+  color: var(--color-primary);
+}
+
+@media (max-width: 860px) {
+  .home-contact-cta {
+    padding: 56px 0 72px;
+  }
+
+  .home-contact-cta__box {
+    padding: 28px;
+  }
+
+  .home-contact-cta__grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .home-contact-cta__item--wide {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .home-contact-cta {
+    padding: 44px 0 56px;
+  }
+
+  .home-contact-cta__box {
+    padding: 22px 18px;
+    border-radius: 20px;
+  }
+
+  .home-contact-cta__intro {
+    margin-bottom: 20px;
+  }
+
+  .home-contact-cta__text {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .home-contact-cta__item {
+    padding: 16px 16px 15px;
+    border-radius: 16px;
+  }
+
+  .home-contact-cta__value {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+}

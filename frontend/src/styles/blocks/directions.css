@@ -1,0 +1,29 @@
+.home-directions {
+  padding: 96px 0;
+}
+
+.home-directions__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.home-directions__card {
+  padding: 32px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: var(--shadow-card);
+}
+
+.home-directions__title {
+  margin: 0 0 16px;
+  font-size: 24px;
+  color: var(--color-text);
+}
+
+.home-directions__text {
+  margin: 0;
+  line-height: 1.8;
+  color: var(--color-text-soft);
+}
